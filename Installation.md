@@ -1,5 +1,3 @@
-Based from [Twillio Blog](https://www.twilio.com/blog/2015/08/setting-up-react-for-es6-with-webpack-and-babel-2.html):
-
 ## Module Installation
 
 `npm init `
@@ -120,3 +118,6 @@ module.exports = config;
 ## Common Installation Errors
 `Refusing to install react-redux as a dependency of itself`
 The module that's currently being installed may be sharing the same name with the package name specified in your *package.json* file. Confirm that your package name isn't causing a naming conflict.
+
+## References
+[Twillio Blog](https://www.twilio.com/blog/2015/08/setting-up-react-for-es6-with-webpack-and-babel-2.html)
