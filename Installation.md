@@ -35,5 +35,5 @@ npm install babel-preset-es2015 --save-dev
 npm install babel-preset-react --save-dev
 ```
 
-## Common Install Errors
+## Common Installation Errors
 `Refusing to install react-redux as a dependency of itself`: The module that's currently being installed may be sharing the same name with the package name specified in your *package.json* file. Confirm that your package name isn't causing a naming conflict.
