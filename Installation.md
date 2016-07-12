@@ -55,7 +55,7 @@ This will allow the **webpack** module to listen for changes to the app's code a
 
 ## Environment Setup
 
-Recreate the following files at the root of your project. You can download the files (here)[#].
+Recreate the following files at the root of your project. You can download the files [here](https://github.com/pvienneau/Reactjs/raw/master/installation/installation.zip).
 
 ## Common Installation Errors
 `Refusing to install react-redux as a dependency of itself`: The module that's currently being installed may be sharing the same name with the package name specified in your *package.json* file. Confirm that your package name isn't causing a naming conflict.
