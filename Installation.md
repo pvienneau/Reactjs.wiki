@@ -115,6 +115,21 @@ var config = {
 module.exports = config;
 ```
 
+**app/components/app.js**
+```
+import React from 'react';
+
+const App = React.createClass({
+  render: function() {
+    return (
+      <h1>Hello World</h1>
+    );
+  }
+});
+
+export default App;
+```
+
 ## Common Installation Errors
 `Refusing to install react-redux as a dependency of itself`
 The module that's currently being installed may be sharing the same name with the package name specified in your *package.json* file. Confirm that your package name isn't causing a naming conflict.
