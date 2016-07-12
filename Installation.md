@@ -53,5 +53,9 @@ In your package.json file, remove the `scripts.test` value and replace it with t
 
 This will allow the **webpack** module to listen for changes to the app's code and rebuild as need be. This will also automatically refresh your page so the changes are reflected.
 
+## Environment Setup
+
+Recreate the following files at the root of your project. You can download the files (here)[#].
+
 ## Common Installation Errors
 `Refusing to install react-redux as a dependency of itself`: The module that's currently being installed may be sharing the same name with the package name specified in your *package.json* file. Confirm that your package name isn't causing a naming conflict.
