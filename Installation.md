@@ -57,5 +57,66 @@ This will allow the **webpack** module to listen for changes to the app's code a
 
 Recreate the following files at the root of your project. You can download the files [here](https://github.com/pvienneau/Reactjs/raw/master/installation/installation.zip).
 
+**index.html**
+```
+<!DOCTYPE html>
+<html lang = "en">
+   <head>
+      <meta charset = "UTF-8">
+      <title>React App</title>
+   </head>
+
+   <body>
+      <div id = "root"></div>
+      <script src = "index.js"></script>
+   </body>
+</html>
+```
+
+**main.js**:
+```
+import React from 'react';
+import ReactDOM from 'react-dom';
+import App from './app/components/app.js';
+
+ReactDOM.render((
+  <App />
+), document.getElementById('root'));
+```
+
+**webpack.config.js**:
+```
+var config = {
+   entry: './main.js',
+
+   output: {
+      path:'./',
+      filename: 'index.js',
+   },
+
+   devServer: {
+      inline: true,
+      port: 8001
+   },
+
+   module: {
+      loaders: [
+         {
+            test: /\.jsx?$/,
+            exclude: /node_modules/,
+            loader: 'babel',
+
+            query: {
+               presets: ['es2015', 'react']
+            }
+         }
+      ]
+   }
+}
+
+module.exports = config;
+```
+
 ## Common Installation Errors
-`Refusing to install react-redux as a dependency of itself`: The module that's currently being installed may be sharing the same name with the package name specified in your *package.json* file. Confirm that your package name isn't causing a naming conflict.
+`Refusing to install react-redux as a dependency of itself`
+The module that's currently being installed may be sharing the same name with the package name specified in your *package.json* file. Confirm that your package name isn't causing a naming conflict.
