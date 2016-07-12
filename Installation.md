@@ -15,6 +15,7 @@ Next we will install **React Router** and **React Redux**:
 
 ```
 npm install react-router --save
+npm install redux --save
 npm install react-redux --save
 ```
 
@@ -33,3 +34,6 @@ npm install babel-core --save-dev
 npm install babel-preset-es2015 --save-dev
 npm install babel-preset-react --save-dev
 ```
+
+## Common Install Errors
+`Refusing to install react-redux as a dependency of itself`: The module that's currently being installed may be sharing the same name with the package name specified in your *package.json* file. Confirm that your package name isn't causing a naming conflict.
