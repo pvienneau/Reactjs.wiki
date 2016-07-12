@@ -1,4 +1,4 @@
-From [Twillio Blog](https://www.twilio.com/blog/2015/08/setting-up-react-for-es6-with-webpack-and-babel-2.html):
+Based from [Twillio Blog](https://www.twilio.com/blog/2015/08/setting-up-react-for-es6-with-webpack-and-babel-2.html):
 
 `npm init `
 
@@ -9,6 +9,13 @@ Now let’s install **React** and the **React DOM**:
 ```
 npm install react --save
 npm install react-dom --save
+```
+
+Next we will install **React Router** and **React Redux**:
+
+```
+npm install react-router --save
+npm install react-redux --save
 ```
 
 We will also need to install **Webpack** and the **Webpack development server** for serving our bundled JavaScript application. You may need to use “sudo” to install the dev server package globally.
