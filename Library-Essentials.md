@@ -2,6 +2,10 @@
 
 > React is a JavaScript library for building user interfaces.
 
+## React DOM
+
+> This package serves as the entry point of the DOM-related rendering paths
+
 ## React Router
 
 > React Router keeps your UI in sync with the URL
