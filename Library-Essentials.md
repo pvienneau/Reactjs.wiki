@@ -51,7 +51,7 @@ _The following packages can be installed on your React environment by running th
 * **babel-preset-react**: Babel preset for React (including JSX).
 
 **Notes**
-* Babel implementation for javascript < ES6 compliant has not yet been successfully implemented and tested. For this reason, the above Babel library might change in the future.
+* Babel implementation for javascript < ES6 compliant has not yet been successfully implemented and tested. For this reason, the included Babel packages found above may change in the future.
 
 ## Miscellaneous
 
