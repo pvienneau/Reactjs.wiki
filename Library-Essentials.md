@@ -35,7 +35,7 @@
 
 ## Material UI
 
-* **material-ui**: ([Documentation](http://www.material-ui.com/#/))React component library implementing Google's Material Design.
+* **material-ui**: ([Documentation](http://www.material-ui.com/#/)) React component library implementing Google's Material Design.
 
 ## Webpack
 
