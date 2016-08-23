@@ -57,4 +57,6 @@ _The following packages can be installed on your React environment by running th
 
 ## Miscellaneous
 
+> Consisting of members or elements of different kinds; of mixed character; Having various qualities, aspects, or subjects. It's where all the misfit packages go, okay?
+
 * **path**: ([Documentation](https://nodejs.org/docs/latest/api/path.html)) Standalone utilities for working with file and directory paths.
