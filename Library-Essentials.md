@@ -43,19 +43,12 @@
 
 * **webpack**: ([Readme](https://github.com/webpack/webpack)) Main compiler logic for project resources.
 * **webpack-dev-server**: ([Documentation](http://webpack.github.io/docs/webpack-dev-server.html)) Live reloading server for webpack.
-* **babel-core**: 
-* **babel-jest**: 
-* **babel-loader**: 
-* **babel-plugin-transform-object-rest-spread**: 
-* **babel-preset-es2015**: 
-* **babel-preset-react**: 
-* **babel-preset-stage-2**: 
+* **babel**
+* **babel-cli**: ([Documentation](https://babeljs.io/docs/usage/cli/)) Babel compiler command line tool.
+* **babel-core**: ([Documentation](http://babeljs.io/docs/usage/api/)) Babel compiler core.
+* **babel-loader**: ([Readme](https://github.com/babel/babel-loader)) Allows to transpile Javascript files using Babel and Webpack.
+* **babel-preset-es2015**: ([Readme](https://github.com/babel/babel/tree/master/packages/babel-preset-es2015)) Babel preset for javascript ES2015.
+* **babel-preset-react**: Babel preset for React.
 
---
-
-* **babel**: 
-* **babel-cli**:
-* **babel-core**:
-* **babel-loader**:
-* **babel-preset-es2015**:
-* **babel-preset-react**:
+**Notes**
+* Babel implementation for javascript < ES6 compliant has not yet been successfully implemented and tested. For this reason, the above Babel library might change in the future.
