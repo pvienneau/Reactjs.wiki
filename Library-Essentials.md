@@ -52,3 +52,7 @@
 
 **Notes**
 * Babel implementation for javascript < ES6 compliant has not yet been successfully implemented and tested. For this reason, the above Babel library might change in the future.
+
+## Miscellaneous
+
+* **path**: ([Documentation](https://nodejs.org/docs/latest/api/path.html)) Standalone utilities for working with file and directory paths.
