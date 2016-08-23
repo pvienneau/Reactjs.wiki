@@ -19,7 +19,7 @@
 * **react-redux**: ([Readme](http://redux.js.org/docs/basics/UsageWithReact.html)) React binding for redux.
 * **react-router-redux**: ([Readme](https://github.com/reactjs/react-router-redux)) React bindings for syncing React Router to Redux
 * **immutable**: ([Documentation](https://facebook.github.io/immutable-js/)) Enforces immutable data structures to the redux store.
-* **redux-thunk**: [Readme](https://github.com/gaearon/redux-thunk) Allows to write action creators that can perform asynchronous dispatches to the store.
+* **redux-thunk**: ([Readme](https://github.com/gaearon/redux-thunk)) Allows to write action creators that can perform asynchronous dispatches to the store.
 
 **Notes**
 * _redux-thunk_: "If you're not sure whether you need it, [you probably don't](http://stackoverflow.com/questions/35411423/how-to-dispatch-a-redux-action-with-a-timeout/35415559#35415559)" 
