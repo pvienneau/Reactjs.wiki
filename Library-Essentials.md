@@ -50,3 +50,12 @@
 * **babel-preset-es2015**: 
 * **babel-preset-react**: 
 * **babel-preset-stage-2**: 
+
+--
+
+* **babel**: 
+* **babel-cli**:
+* **babel-core**:
+* **babel-loader**:
+* **babel-preset-es2015**:
+* **babel-preset-react**:
