@@ -45,8 +45,6 @@ _The following packages can be installed on your React environment by running th
 
 * **webpack**: ([Readme](https://github.com/webpack/webpack)) Main compiler logic for project resources.
 * **webpack-dev-server**: ([Documentation](http://webpack.github.io/docs/webpack-dev-server.html)) Live reloading server for webpack.
-* **babel**
-* **babel-cli**: ([Documentation](https://babeljs.io/docs/usage/cli/)) Babel compiler command line tool.
 * **babel-core**: ([Documentation](http://babeljs.io/docs/usage/api/)) Babel compiler core.
 * **babel-loader**: ([Readme](https://github.com/babel/babel-loader)) Allows to transpile Javascript files using Babel and Webpack.
 * **babel-preset-es2015**: ([Readme](https://github.com/babel/babel/tree/master/packages/babel-preset-es2015)) Babel preset for javascript ES5.
