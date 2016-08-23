@@ -2,11 +2,11 @@
 
 > React is a JavaScript library for building user interfaces.
 
-* react: ([Documentation](https://facebook.github.io/react/docs/getting-started.html))
-* react-dom: ([Getting Started](https://www.npmjs.com/package/react-dom)) Faciliates rendering of components on client-side and server-side
-* react-router: ([Documentation](https://github.com/reactjs/react-router/tree/master/docs)) URL-based component rendering.
-* react-tap-event-plugin: ([Repo](react-tap-event-plugin)) Fixes [300ms tap delay bug](https://developers.google.com/web/updates/2013/12/300ms-tap-delay-gone-away) on React components.
-* react-redirect: ([Readme](https://github.com/Driftt/react-redirect)) Declarative implementation of redirection within your React application.
+* **react**: ([Documentation](https://facebook.github.io/react/docs/getting-started.html))
+* **react-dom**: ([Getting Started](https://www.npmjs.com/package/react-dom)) Faciliates rendering of components on client-side and server-side
+* **react-router**: ([Documentation](https://github.com/reactjs/react-router/tree/master/docs)) URL-based component rendering.
+* **react-tap-event-plugin**: ([Repo](react-tap-event-plugin)) Fixes [300ms tap delay bug](https://developers.google.com/web/updates/2013/12/300ms-tap-delay-gone-away) on React components.
+* **react-redirect**: ([Readme](https://github.com/Driftt/react-redirect)) Declarative implementation of redirection within your React application.
 
 **Notes**
 * _react-tap-event-plugin_ will become deprecated in a future release of React (1.0)
@@ -15,11 +15,11 @@
 
 > Redux helps you write applications that behave consistently, run in different environments (client, server, and native), and are easy to test.
 
-* redux: ([Documentation](http://redux.js.org/)) A predictable state container for managing your client-side data.
-* react-redux: ([Readme](http://redux.js.org/docs/basics/UsageWithReact.html)) React binding for redux.
-* react-router-redux: ([Readme](https://github.com/reactjs/react-router-redux)) React bindings for syncing React Router to Redux
-* immutable: ([Documentation](https://facebook.github.io/immutable-js/)) Enforces immutable data structures to the redux store.
-* redux-thunk: [Readme](https://github.com/gaearon/redux-thunk) Allows to write action creators that can perform asynchronous dispatches to the store.
+* **redux**: ([Documentation](http://redux.js.org/)) A predictable state container for managing your client-side data.
+* **react-redux**: ([Readme](http://redux.js.org/docs/basics/UsageWithReact.html)) React binding for redux.
+* **react-router-redux**: ([Readme](https://github.com/reactjs/react-router-redux)) React bindings for syncing React Router to Redux
+* **immutable**: ([Documentation](https://facebook.github.io/immutable-js/)) Enforces immutable data structures to the redux store.
+* **redux-thunk**: [Readme](https://github.com/gaearon/redux-thunk) Allows to write action creators that can perform asynchronous dispatches to the store.
 
 **Notes**
 * _redux-thunk_: "If you're not sure whether you need it, [you probably don't](http://stackoverflow.com/questions/35411423/how-to-dispatch-a-redux-action-with-a-timeout/35415559#35415559)" 
@@ -28,15 +28,18 @@
 
 > Jest is a JavaScript unit testing framework, used by Facebook to test services and React applications.
 
-* jest: ([Documentation](https://facebook.github.io/jest/)) Javascript test framework for React.
-* jest-cli: Command-line extension to Jest framework.
-* enzyme: ([Documentation](http://airbnb.io/enzyme/index.html)) Testing library for Jest, facilitating asserts, manipulations and traversals. Also enable simpler action simulations on elements.
-* sinon: ([Documentation](http://sinonjs.org/)) Standalone function mocking and spies for testing purposes.
+* **jest**: ([Documentation](https://facebook.github.io/jest/)) Javascript test framework for React.
+* **jest-cli**: Command-line extension to Jest framework.
+* **enzyme**: ([Documentation](http://airbnb.io/enzyme/index.html)) Testing library for Jest, facilitating asserts, manipulations and traversals. Also enable simpler action simulations on elements.
+* **sinon**: ([Documentation](http://sinonjs.org/)) Standalone function mocking and spies for testing purposes.
 
 ## Material UI
 
-* material-ui: ([Documentation](http://www.material-ui.com/#/))React component library implementing Google's Material Design.
+* **material-ui**: ([Documentation](http://www.material-ui.com/#/))React component library implementing Google's Material Design.
 
 ## Webpack
 
 > Webpack is a module bundler which takes modules with dependencies and generates static assets by bundling them together based on some configuration.
+
+* **webpack**:
+* **webpack-dev-server**:
