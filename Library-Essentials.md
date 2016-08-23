@@ -41,5 +41,12 @@
 
 > Webpack is a module bundler which takes modules with dependencies and generates static assets by bundling them together based on some configuration.
 
-* **webpack**:
-* **webpack-dev-server**:
+* **webpack**: ([Readme](https://github.com/webpack/webpack)) Main compiler logic for project resources.
+* **webpack-dev-server**: ([Documentation](http://webpack.github.io/docs/webpack-dev-server.html)) Live reloading server for webpack.
+* **babel-core**: 
+* **babel-jest**: 
+* **babel-loader**: 
+* **babel-plugin-transform-object-rest-spread**: 
+* **babel-preset-es2015**: 
+* **babel-preset-react**: 
+* **babel-preset-stage-2**: 
