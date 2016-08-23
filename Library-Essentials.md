@@ -1,3 +1,5 @@
+_The following packages can be installed on your React environment by running the `npm install` command. See [here](http://andrewhfarmer.com/build-your-own-starter) for instructions on setting up your React environment._
+
 ## React
 
 > React is a JavaScript library for building user interfaces.
