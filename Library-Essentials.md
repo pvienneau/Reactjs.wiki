@@ -47,8 +47,8 @@
 * **babel-cli**: ([Documentation](https://babeljs.io/docs/usage/cli/)) Babel compiler command line tool.
 * **babel-core**: ([Documentation](http://babeljs.io/docs/usage/api/)) Babel compiler core.
 * **babel-loader**: ([Readme](https://github.com/babel/babel-loader)) Allows to transpile Javascript files using Babel and Webpack.
-* **babel-preset-es2015**: ([Readme](https://github.com/babel/babel/tree/master/packages/babel-preset-es2015)) Babel preset for javascript ES2015.
-* **babel-preset-react**: Babel preset for React.
+* **babel-preset-es2015**: ([Readme](https://github.com/babel/babel/tree/master/packages/babel-preset-es2015)) Babel preset for javascript ES5.
+* **babel-preset-react**: Babel preset for React (including JSX).
 
 **Notes**
 * Babel implementation for javascript < ES6 compliant has not yet been successfully implemented and tested. For this reason, the above Babel library might change in the future.
