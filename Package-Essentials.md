@@ -27,6 +27,7 @@ _The following packages can be installed on your React environment by running th
 
 **Notes**
 * _redux-thunk_: "If you're not sure whether you need it, [you probably don't](http://stackoverflow.com/questions/35411423/how-to-dispatch-a-redux-action-with-a-timeout/35415559#35415559)" 
+* [_redux-act_](https://github.com/pauldijou/redux-act): Might be an interesting package to use in order to reduce the amount of code around setting up action creators and reducers - in the goal of keeping the code [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself).
 
 ## Jest
 
