@@ -1,4 +1,4 @@
-_The following packages can be installed on your React environment by running the `npm install` command. See [here](http://andrewhfarmer.com/build-your-own-starter) for instructions on setting up your React environment._
+_The following packages can be installed on your React environment by running the `npm install` command. See [here](http://andrewhfarmer.com/build-your-own-starter) for a quick how-to on setting up your React environment._
 
 ## React
 
