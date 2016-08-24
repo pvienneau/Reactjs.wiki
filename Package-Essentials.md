@@ -1,3 +1,5 @@
+This is an evergrowing list of packages used in our React environments. This list may change periodically as our knowledge of the React world and our understanding of our React environment grows with time. That being said, the intent of this list is to showcase the essential packages that will allow to setup a full feature React environment. Some exceptional packages that are specific to the given project or environment may be omitted as they would not necessarily be used in all environments.
+
 _The following packages can be installed on your React environment by running the `npm install` command. See [here](http://andrewhfarmer.com/build-your-own-starter) for a quick how-to on setting up your React environment._
 
 ## React
